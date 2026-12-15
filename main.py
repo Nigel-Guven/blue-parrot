@@ -1,4 +1,5 @@
 from animals import add_animal, display_animal_price, display_animals
+from app.banner import display_banner
 from app.csv_reader import read_csv
 from objects.bird import Bird
 
@@ -7,7 +8,9 @@ cages = read_csv("data/cages.csv")
 
 
 def main():
-    print("Welcome to the Blue Parrot Pet Shop!")
+    print("\tWelcome to the Blue Parrot Pet Shop!")
+
+    display_banner()
 
     while True:
         print("\nPet Shop Menu")
