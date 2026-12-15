@@ -1,16 +1,15 @@
 
 from objects.bird import Bird
+from app.csv_reader import read_csv
+
+birds = read_csv("data/birds.csv")
+cages = read_csv("data/cages.csv")
 
 
 def main():
     print("Welcome to the Bird Store!")
-    # Create a bird object
-    bird1 = Bird("Parrot", 150.00, "Brazil", 2, "Male")
-    bird2 = Bird("Canary", 50.00, "Spain", 1, "Female")
-    
     # Display bird details
-    bird1.display_info()
-    bird2.display_info()
+    print(birds)
 
 if __name__ == "__main__":
     main()
