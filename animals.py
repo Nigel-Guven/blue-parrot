@@ -29,7 +29,7 @@ def add_animal():
         return
 
     try:
-        price = float(input("Enter animal price (£): ").strip())
+        price = float(input("Enter animal price (€): ").strip())
         if price < 0:
             raise ValueError
     except ValueError:
@@ -37,7 +37,7 @@ def add_animal():
         return
 
     animals[name] = price
-    print(f"{name} added at £{price:.2f}.")
+    print(f"{name} added at €{price:.2f}.")
 
 
 def display_animal_price():
@@ -45,6 +45,6 @@ def display_animal_price():
     name = input("Enter animal name: ").strip()
     for animal, price in animals.items():
         if animal.lower() == name.lower():
-            print(f"{animal}: £{price:.2f}")
+            print(f"{animal}: €{price:.2f}")
             return
     print(f"{name or 'That animal'} is not in the catalog.")
