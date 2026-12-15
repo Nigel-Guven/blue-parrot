@@ -3,10 +3,16 @@ from app.banner import display_banner
 from app.csv_reader import read_csv
 from objects.bird import Bird
 
+animals = read_csv("data/animals.csv")
 birds = read_csv("data/birds.csv")
 cages = read_csv("data/cages.csv")
-foods = read_csv("data/foods.csv")
+
+animals = read_csv("data/animals.csv")
+birds = read_csv("data/birds.csv")
+cages = read_csv("data/cages.csv")
 firstaid = read_csv("data/firstaid.csv")
+foods = read_csv("data/foods.csv")
+
 
 def main():
     print("\tWelcome to the Blue Parrot Pet Shop!")
@@ -24,7 +30,9 @@ def main():
         choice = input("Choose an option: ").strip()
         if choice == "1":
             print("\nAvailable Birds:")
-            print(birds)
+            for bird in birds:
+                print(bird["species"])
+                print(bird["price"])
         elif choice == "2":
             display_animals()
         elif choice == "3":

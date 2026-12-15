@@ -14,4 +14,7 @@ class Bird:
         print(f"Origin: {self.country_of_origin}")
         print(f"Age: {self.age}")
         print(f"Gender: {self.gender}")
+        
+    def display_bird_price(self):
+        print(f"The price of the {self.species} is: €{self.price:.2f}")
     
