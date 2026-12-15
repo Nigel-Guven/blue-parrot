@@ -28,3 +28,9 @@ GroomingSupplies    -- Maryam
 BreedingSupplies    -- Maryam
 FirstAid            -- Chelsie
 Animals             -- Kamali
+
+Animal menu
+------------
+Run `python main.py` to open the terminal menu. It lets customers list birds,
+list the available animals with prices, add an animal with a price, or look up
+one animal's price. The starting animal catalog is kept in `animals.py`.

@@ -1,15 +1,37 @@
-
-from objects.bird import Bird
+from animals import add_animal, display_animal_price, display_animals
 from app.csv_reader import read_csv
+from objects.bird import Bird
 
 birds = read_csv("data/birds.csv")
 cages = read_csv("data/cages.csv")
 
 
 def main():
-    print("Welcome to the Bird Store!")
-    # Display bird details
-    print(birds)
+    print("Welcome to the Blue Parrot Pet Shop!")
+
+    while True:
+        print("\nPet Shop Menu")
+        print("1. List birds")
+        print("2. List animals and prices")
+        print("3. Add an animal")
+        print("4. Show an animal's price")
+        print("5. Exit")
+
+        choice = input("Choose an option: ").strip()
+        if choice == "1":
+            print("\nAvailable Birds:")
+            print(birds)
+        elif choice == "2":
+            display_animals()
+        elif choice == "3":
+            add_animal()
+        elif choice == "4":
+            display_animal_price()
+        elif choice == "5":
+            print("Goodbye!")
+            break
+        else:
+            print("Please choose an option from 1 to 5.")
 
 if __name__ == "__main__":
     main()
