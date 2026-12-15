@@ -20,3 +20,11 @@ Customers can review their order
 Employees can apply promotional discounts
 
 -------------------------
+
+Bird                -- Nigel
+Food                -- Chelsie
+Cage                -- Nigel
+GroomingSupplies    -- Maryam
+BreedingSupplies    -- Maryam
+FirstAid            -- Chelsie
+Animals             -- Kamali
