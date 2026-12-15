@@ -5,7 +5,8 @@ from objects.bird import Bird
 
 birds = read_csv("data/birds.csv")
 cages = read_csv("data/cages.csv")
-
+foods = read_csv("data/foods.csv")
+firstaid = read_csv("data/firstaid.csv")
 
 def main():
     print("\tWelcome to the Blue Parrot Pet Shop!")
