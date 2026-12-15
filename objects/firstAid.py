@@ -1,5 +1,5 @@
 class FirstAid():
-    def __init__(self, name, price, description, healing_amount):
+    def __init__(self, name, price, description):
         self.name = name
         self.price = price
         self.description = description
