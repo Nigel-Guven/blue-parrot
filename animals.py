@@ -14,7 +14,7 @@ def display_animals():
     """Print every animal and its price."""
     print("\nAvailable Animals:")
     for name, price in animals.items():
-        print(f"{name}: £{price:.2f}")
+        print(f"{name}: €{price:.2f}")
 
 
 def add_animal():
