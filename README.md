@@ -26,10 +26,11 @@ The application will provide a terminal-based user interface where customers can
 - Employee Access Part  - Maryam
 
 ### Customer Features
+
 - [ ✅ ] Display a menu of available products and categories.
 - [ ✅ ] Browse and select products.
-- [ ✅ ] View additional details about individual products.
 - [ ✅ ] Add multiple products to an order.
+- [ ✅ ] View additional details about individual products.
 - [ ✅ ] Review their current order.
 - [ ✅ ] View an order summary before completing their purchase.
 
@@ -57,15 +58,15 @@ The pet shop will offer the following product categories:
 | 🩹 First Aid | First aid and animal care products. |
 | 🐾 Animals | Other animals available in the shop. |
 
-## 🐾 Animal Menu
+## 🐾 Animals
 
-A dedicated animal menu will allow customers to browse the animals available in the pet shop and view their details.
+Animals are one of the product categories. Their details are loaded from `data/animals.csv` and shown when a customer browses an animal.
 
 ## 🛠️ Technologies
 
 - **Language:** Python
 - **Interface:** Python Terminal
-- **Data Storage:** CSV files
+- **Data Storage:** CSV files in `data/`, including `orders.csv` for completed purchases.
 
 ## 🚀 Getting Started
 
