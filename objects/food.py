@@ -28,7 +28,7 @@ def display_foods():
     print()'''
 from main import foods
 def show_food_details():
-    food_name = input("Enter the name of the food to see details: ").strip()
+    food_name = input("Enter the name of the food to see details: ").title()
     if food_name in foods:
         price, description = foods[food_name]
         print(f"\nDetails for {food_name}:")

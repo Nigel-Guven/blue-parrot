@@ -2,7 +2,8 @@ from animals import add_animal, display_animal_age, display_animal_price, displa
 from app.banner import display_banner
 from app.csv_reader import read_csv
 from objects.bird import Bird
-
+from objects.food import show_food_details, add_food, remove_food
+from objects.firstAid import show_firstaid_details, add_firstaid_item, remove_firstaid_item
 animals = read_csv("data/animals.csv")
 birds = read_csv("data/birds.csv")
 cages = read_csv("data/cages.csv")
