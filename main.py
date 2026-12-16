@@ -1,35 +1,74 @@
 from app.banner import display_banner
 from app.catalog import browse_products, load_product_categories
 from app.order import complete_purchase, review_order
+from app.handlers.breeding_supplies_handler import BreedingSuppliesHandler
+from app.handlers.cage_handler import CageHandler
+from app.handlers.animal_handler import AnimalHandler
+from app.handlers.bird_handler import BirdHandler
+from app.handlers.first_aid_handler import FirstAidHandler
+from app.handlers.food_handler import FoodHandler
+from app.handlers.grooming_supplies_handler import GroomingSuppliesHandler
+from app.menu import get_menu_choice
+from app.utilities.csv_reader import read_csv
+from objects.bird import Bird
 
+animal_handler = AnimalHandler()
+bird_handler = BirdHandler()
+breeding_bird_handler = BreedingSuppliesHandler()
+cage_handler = CageHandler()
+first_aid_handler = FirstAidHandler()
+food_handler = FoodHandler()
+grooming_handler = GroomingSuppliesHandler()
+#order_handler = OrderHandler()
+
+order = []
 
 def main():
-    print("\tWelcome to the Blue Parrot Pet Shop!")
+    
+
     display_banner()
 
     categories = load_product_categories()
     order = []
-
+    
     while True:
-        print("\nPet Shop")
-        print("1. Browse product categories")
-        print("2. Review current order")
-        print("3. Complete purchase")
-        print("4. Exit")
+        choice = get_menu_choice()
 
-        choice = input("Choose an option: ").strip()
-        if choice == "1":
-            browse_products(categories, order)
-        elif choice == "2":
-            review_order(order)
-        elif choice == "3":
-            complete_purchase(order)
-        elif choice == "4":
-            print("Goodbye!")
+        if choice == "0":
+            print("\nSecret Employee Section HERE...")
             break
-        else:
-            print("Please choose an option from 1 to 4.")
 
+        elif choice == "1":
+            bird_handler.display_birds()
+
+        elif choice == "2":
+            animal_handler.display_animals()
+
+        elif choice == "3":
+            cage_handler.display_cages()
+
+        elif choice == "4":
+            first_aid_handler.display_firstaid()
+
+        elif choice == "5":
+            food_handler.display_foods()
+        
+        elif choice == "6":
+            grooming_handler.display_grooming_supplies()
+            
+        elif choice == "7":
+            breeding_bird_handler.display_breeding_supplies()
+
+        elif choice == "8":
+            print("\nOrder Stuff goes here...")
+            #order_handler.review_order(order)
+
+        elif choice == "9":
+            print("\nThank you for visiting Blue Parrot!")
+            break
+
+        else:
+            print("\nInvalid selection. Please choose 1-9.")
 
 if __name__ == "__main__":
     main()
