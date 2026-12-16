@@ -22,11 +22,12 @@ def display_firstaid_items():
     for item_name, (price, description) in FirstAid_items.items():
         print(f"{item_name} - €{price:.2f}")
     print()
-
+'''
+from main import firstaid
 def show_firstaid_details():
     item_name = input("Enter the name of the first aid item to see details: ").strip()
-    if item_name in FirstAid_items:
-        price, description = FirstAid_items[item_name]
+    if item_name in firstaid:
+        price, description = firstaid[item_name]
         print(f"\nDetails for {item_name}:")
         print(f"Price: €{price:.2f}")
         print(f"Description: {description}")
@@ -35,7 +36,7 @@ def show_firstaid_details():
 
 def add_firstaid_item():
     item_name = input("Enter the name of the first aid item: ").title()
-    if item_name in FirstAid_items:
+    if item_name in firstaid:
         print(f"{item_name} already exists in the list.")
         return
     try:
@@ -44,14 +45,14 @@ def add_firstaid_item():
         print("Invalid price. Please enter a numeric value.")
         return
     description = input("Enter a description for the first aid item: ").strip()
-    FirstAid_items[item_name] = (price, description)
+    firstaid[item_name] = (price, description)
     print(f"{item_name} has been added to the list.")
 
 def remove_firstaid_item():
     item_name = input("Enter the name of the first aid item to remove: ").title()
-    if item_name in FirstAid_items:
-        del FirstAid_items[item_name]
+    if item_name in firstaid:
+        del firstaid[item_name]
         print(f"{item_name} has been removed")
     else:
         print(f"{item_name} not found")
-        '''
+        

@@ -1,13 +1,19 @@
 from animals import add_animal, display_animal_age, display_animal_price, display_animals
 from app.banner import display_banner
 from app.csv_reader import read_csv
-from app.order import add_to_order, complete_purchase, review_order
+from objects.bird import Bird
 
-animal_products = read_csv("data/animals.csv")
+animals = read_csv("data/animals.csv")
+birds = read_csv("data/birds.csv")
+cages = read_csv("data/cages.csv")
+
+animals = read_csv("data/animals.csv")
 birds = read_csv("data/birds.csv")
 cages = read_csv("data/cages.csv")
 firstaid = read_csv("data/firstaid.csv")
 foods = read_csv("data/foods.csv")
+breeding_supplies = read_csv("data/breeding.supplies.csv")
+grooming_supplies = read_csv("data/grooming.supplies.csv")
 
 
 def display_product_list(title, products, name_key):
