@@ -12,8 +12,8 @@ birds = read_csv("data/birds.csv")
 cages = read_csv("data/cages.csv")
 firstaid = read_csv("data/firstaid.csv")
 foods = read_csv("data/foods.csv")
-breeding_supplies = read_csv("data/breeding.supplies.csv")
-grooming_supplies = read_csv("data/grooming.supplies.csv")
+breeding_supplies = read_csv("data/breeding_supplies.csv")
+grooming_supplies = read_csv("data/grooming_supplies.csv")
 
 
 def display_product_list(title, products, name_key):
