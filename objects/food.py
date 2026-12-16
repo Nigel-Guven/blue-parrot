@@ -25,8 +25,8 @@ def display_foods():
     print("\nAvailable Foods:")
     for food_name, (price, description) in foods.items():
         print(f"{food_name} - €{price:.2f}")
-    print()
-
+    print()'''
+from main import foods
 def show_food_details():
     food_name = input("Enter the name of the food to see details: ").strip()
     if food_name in foods:
@@ -57,4 +57,4 @@ def remove_food():
         del foods[food_name]
         print(f"{food_name} has been removed")
     else:
-        print(f"{food_name} not found")'''
+        print(f"{food_name} not found")
