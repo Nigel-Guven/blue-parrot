@@ -15,7 +15,7 @@ def display_menu():
     print("5. List Food Supplies")
     print("6. List Grooming Supplies")
     print("7. List Breeding Supplies")
-    print("8. Review Order")
+    print("8. Make an Order")
     print("9. Exit")
     print("===================================")
 

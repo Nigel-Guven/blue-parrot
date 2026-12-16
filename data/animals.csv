@@ -1,9 +1,9 @@
-species,price,age,gender,country_of_origin
-Rabbit,35.00,6 months,Male or Female,Europe
-Hamster,15.00,4 months,Male or Female,Syria
-Guinea Pig,30.00,5 months,Male or Female,South America
-Mouse,10.00,3 months,Male or Female,Central Asia
-Gerbil,18.00,4 months,Male or Female,Mongolia
-Rat,20.00,5 months,Male or Female,Asia
-Turtle,45.00,1 year,Male or Female,Varies by species
-Goldfish,5.00,6 months,Male or Female,China
+initial_name,species,price,age,gender,country_of_origin
+Bugsy,Rabbit,35.00,6 months,Male,Europe
+JohnnyHamcheck,Hamster,15.00,4 months,Male,Syria
+Korra,Guinea Pig,30.00,5 months,Female,South America
+Jerry,Mouse,10.00,3 months,Male,Central Asia
+Gary,Gerbil,18.00,4 months,Male,Mongolia
+Larry,Rat,20.00,5 months,Male,Asia
+Crush,Turtle,45.00,1 year,Female,Varies by species
+"King Henry VIII",Goldfish,5.00,6 months,Male,China

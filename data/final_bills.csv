@@ -1,3 +1,6 @@
 order_id,order_date,category,product_name,quantity,unit_price,line_subtotal,discount_type,discount_pct,discounted_line_total,order_subtotal,final_bill_total
 B9CE3687,2026-12-16T20:53:36+00:00,Birds,Cockatiel,1,85.00,85.00,STAFFDISCOUNT,10%,76.50,93.00,83.70
 B9CE3687,2026-12-16T20:53:36+00:00,Breeding Supplies,Nesting Materials,1,8.00,8.00,STAFFDISCOUNT,10%,7.20,93.00,83.70
+045B408B,2026-12-16T21:16:56+00:00,Animals,Hamster,1,15.00,15.00,BLACKFRIDAYSALE,20%,12.00,50.00,40.00
+045B408B,2026-12-16T21:16:56+00:00,Birds,Java Sparrow,1,30.00,30.00,BLACKFRIDAYSALE,20%,24.00,50.00,40.00
+045B408B,2026-12-16T21:16:56+00:00,Food,Dried Fruits,1,5.00,5.00,BLACKFRIDAYSALE,20%,4.00,50.00,40.00

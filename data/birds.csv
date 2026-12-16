@@ -1,16 +1,16 @@
-species,price,country_of_origin,age,gender
-Budgerigar,35.00,Australia,6 months,Male
-Cockatiel,85.00,Australia,1 year,Female
-African Grey Parrot,1200.00,Africa,2 years,Male
-Blue-and-Gold Macaw,1800.00,South America,3 years,Female
-Lovebird,65.00,Africa,8 months,Male
-Canary,45.00,Spain,5 months,Female
-Zebra Finch,25.00,Australia,4 months,Male
-Gouldian Finch,75.00,Australia,7 months,Female
-Indian Ringneck Parakeet,350.00,India,1 year,Male
-Conure,250.00,South America,9 months,Female
-Eclectus Parrot,950.00,Indonesia,2 years,Male
-Diamond Dove,40.00,Australia,6 months,Female
-Pionus Parrot,600.00,Central America,18 months,Male
-Rosella,110.00,Australia,1 year,Female
-Java Sparrow,30.00,Indonesia,5 months,Male
+initial_name,species,price,country_of_origin,age,gender
+Buddy,Budgerigar,35.00,Australia,6 months,Male
+Lana,Cockatiel,85.00,Australia,1 year,Female
+Shaka,African Grey Parrot,1200.00,Africa,2 years,Male
+Lady,Blue-and-Gold Macaw,1800.00,South America,3 years,Female
+Logan,Lovebird,65.00,Africa,8 months,Male
+Katara,Canary,45.00,Spain,5 months,Female
+Stripes,Zebra Finch,25.00,Australia,4 months,Male
+Derek,Gouldian Finch,75.00,Australia,7 months,Female
+Indiana,Indian Ringneck Parakeet,350.00,India,1 year,Male
+Sarah Connor,Conure,250.00,South America,9 months,Female
+Murgo,Eclectus Parrot,950.00,Indonesia,2 years,Male
+Diana,Diamond Dove,40.00,Australia,6 months,Female
+Troy Parrott,Pionus Parrot,600.00,Central America,18 months,Male
+Rose,Rosella,110.00,Australia,1 year,Female
+Rassie Erasmus,Java Sparrow,30.00,Indonesia,5 months,Male
