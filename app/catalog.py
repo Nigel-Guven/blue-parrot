@@ -1,7 +1,7 @@
 from pathlib import Path
 
-from app.csv_reader import read_csv
 from app.order import add_to_order
+from app.utils.csv_reader import read_csv
 
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
@@ -16,7 +16,7 @@ def load_product_categories():
         ("Grooming Supplies", "grooming_supplies.csv", "name"),
         ("Breeding Supplies", "breeding_supplies.csv", "name"),
         ("First Aid", "firstaid.csv", "name"),
-        ("Animals", "animals.csv", "name"),
+        ("Animals", "animals.csv", "species"),
     ]
     return [
         {
