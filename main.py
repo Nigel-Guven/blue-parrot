@@ -43,6 +43,16 @@ def main():
             display_animal_age()
         elif choice == "5":
             display_animal_price()
+        elif choice == "7":
+            print("\nAvailable Foods:")
+            for food in foods:
+                print(food["food_name"])
+                print(food["price"])
+        elif choice == "8":
+            print("\nAvailable First Aid Items:")
+            for item in firstaid:
+                print(item["name"])
+                print(item["price"])
         elif choice == "6":
             print("Goodbye!")
             break
