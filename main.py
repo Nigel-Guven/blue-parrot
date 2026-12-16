@@ -26,7 +26,7 @@ def main():
         print("3. Add an animal")
         print("4. Show an animal's price")
         print("5. Exit")
-
+        
         choice = input("Choose an option: ").strip()
         if choice == "1":
             print("\nAvailable Birds:")
