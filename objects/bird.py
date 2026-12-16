@@ -1,4 +1,3 @@
-
 class Bird:
     def __init__(self, species, price, country_of_origin, age, gender):
         self.species = species
@@ -6,7 +5,6 @@ class Bird:
         self.country_of_origin = country_of_origin
         self.age = age
         self.gender = gender
-        
         
     def display_info(self):
         print(f"Species: {self.species}")
