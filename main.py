@@ -46,6 +46,11 @@ def main():
             for food in foods:
                 print(food["food_name"])
                 print(food["price"])
+        elif choice == "8":
+            print("\nAvailable First Aid Items:")
+            for item in firstaid:
+                print(item["name"])
+                print(item["price"])
         elif choice == "6":
             print("Goodbye!")
             break
