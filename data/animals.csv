@@ -1,4 +1,4 @@
-name,price,age,gender,origin
+species,price,age,gender,country_of_origin
 Rabbit,35.00,6 months,Male or Female,Europe
 Hamster,15.00,4 months,Male or Female,Syria
 Guinea Pig,30.00,5 months,Male or Female,South America

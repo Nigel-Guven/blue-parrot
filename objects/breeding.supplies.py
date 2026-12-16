@@ -4,14 +4,13 @@ class Supplies():
         self.price = price
         self.description = description
 
-    # Display product information
     def display_info(self):
         print(f"Name: {self.name}")
         print(f"Price: €{self.price:.2f}")
         print(f"Description: {self.description}")
 
 
-
+# Store breeding supplies
 breeding_supplies = [
     Supplies("Breeding Boxes", 25.00, "Boxes for birds to lay eggs and nest."),
     Supplies("Nesting Materials", 8.00, "Coconut fibre, hay and straw for nesting."),
