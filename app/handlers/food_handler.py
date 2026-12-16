@@ -13,10 +13,11 @@ class FoodHandler:
             print("-" * 43)
 
             for index, food in enumerate(self.foods, start=1):
+                price_str = f"€{float(food['price']):.2f}"
                 print(
                     f"{index:<6}"
                     f"{food['food_name']:<25}"
-                    f"€{float(food['price']):>9.2f}"
+                    f"{price_str:>10}"
                 )
 
             print("\nEnter a food BY NUMBER to view details.")

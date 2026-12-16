@@ -1,8 +1,6 @@
 from pathlib import Path
 
-from app.order import add_to_order
-from app.utils.csv_reader import read_csv
-
+from app.utilities.csv_reader import read_csv
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
@@ -89,8 +87,7 @@ def browse_products(categories, order):
     _display_product_details(product, name_field)
     add_choice = input("Add this product to your order? (y/n): ").strip().lower()
     if add_choice == "y":
-        add_to_order(
-            order,
+        order.add_item(
             product[name_field],
             product["price"],
             category["name"],

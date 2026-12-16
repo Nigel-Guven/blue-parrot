@@ -1,3 +1,0 @@
-order_id,order_date,category,product_name,quantity,unit_price,line_total,order_total
-E9464463,2026-12-16T15:10:55+00:00,Animals,Rabbit,1,35.00,35.00,35.00
-9DED62D3,2026-12-16T15:11:49+00:00,Cages,Cockatiel Cage,1,85.00,85.00,85.00

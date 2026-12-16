@@ -14,10 +14,11 @@ class CageHandler:
             print("-" * 43)
 
             for index, cage in enumerate(self.cages, start=1):
+                price_str = f"€{float(cage['price']):.2f}"
                 print(
                     f"{index:<6}"
                     f"{cage['cage_type']:<25}"
-                    f"€{float(cage['price']):>9.2f}"
+                    f"{price_str:>10}"
                 )
 
             print("\nEnter a cage BY NUMBER to view details.")

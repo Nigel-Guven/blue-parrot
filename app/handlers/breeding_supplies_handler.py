@@ -14,10 +14,11 @@ class BreedingSuppliesHandler:
             print("-" * 43)
 
             for index, supply in enumerate(self.breeding_supplies, start=1):
+                price_str = f"€{float(supply['price']):.2f}"
                 print(
                     f"{index:<6}"
                     f"{supply['name']:<25}"
-                    f"€{float(supply['price']):>9.2f}"
+                    f"{price_str:>10}"
                 )
 
             print("\nEnter a product BY NUMBER to view details.")

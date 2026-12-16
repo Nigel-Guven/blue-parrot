@@ -14,10 +14,11 @@ class AnimalHandler:
             print("-" * 43)
 
             for index, animal in enumerate(self.animals, start=1):
+                price_str = f"€{float(animal['price']):.2f}"
                 print(
                     f"{index:<6}"
                     f"{animal['species']:<25}"
-                    f"€{float(animal['price']):>9.2f}"
+                    f"{price_str:>10}"
                 )
 
             print("\nEnter an animal BY NUMBER to view details.")
