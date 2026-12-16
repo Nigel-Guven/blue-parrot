@@ -1,13 +1,10 @@
 from animals import add_animal, display_animal_age, display_animal_price, display_animals
 from app.banner import display_banner
 from app.csv_reader import read_csv
-from objects.bird import Bird
+from app.order import add_to_order, complete_purchase, review_order
 
-animals = read_csv("data/animals.csv")
-birds = read_csv("data/birds.csv")
-cages = read_csv("data/cages.csv")
 
-animals = read_csv("data/animals.csv")
+animal_products = read_csv("data/animals.csv")
 birds = read_csv("data/birds.csv")
 cages = read_csv("data/cages.csv")
 firstaid = read_csv("data/firstaid.csv")
@@ -68,6 +65,8 @@ def main():
         ("Cages", cages, "cage_type"),
         ("Food", foods, "food_name"),
         ("First aid", firstaid, "name"),
+        ("Breeding supplies", breeding_supplies, "name"),
+        ("Grooming supplies", grooming_supplies, "name"),
     ]
 
     while True:
@@ -80,10 +79,12 @@ def main():
         print("6. List foods and prices")
         print("7. List first aid items and prices")
         print("8. List cages and prices")
-        print("9. Add a product to your order")
-        print("10. Review your current order")
-        print("11. Complete your purchase")
-        print("12. Exit")
+        print("9. List breeding supplies and prices")
+        print("10. List grooming supplies and prices")
+        print("11. Add a product to your order")
+        print("12. Review your current order")
+        print("13. Complete your purchase")
+        print("14. Exit")
 
         choice = input("Choose an option: ").strip()
         if choice == "1":
@@ -92,6 +93,7 @@ def main():
             display_animals()
         elif choice == "3":
             add_animal()
+            categories[1] = ("Animals", read_csv("data/animals.csv"), "name")
         elif choice == "4":
             display_animal_age()
         elif choice == "5":
@@ -103,18 +105,22 @@ def main():
         elif choice == "8":
             display_product_list("Cages", cages, "cage_type")
         elif choice == "9":
+            display_product_list("Breeding Supplies", breeding_supplies, "name")
+        elif choice == "10":
+            display_product_list("Grooming Supplies", grooming_supplies, "name")
+        elif choice == "11":
             add_product_to_order(order, categories)
             if order:
                 review_order(order)
-        elif choice == "10":
-            review_order(order)
-        elif choice == "11":
-            complete_purchase(order)
         elif choice == "12":
+            review_order(order)
+        elif choice == "13":
+            complete_purchase(order)
+        elif choice == "14":
             print("Goodbye!")
             break
         else:
-            print("Please choose an option from 1 to 12.")
+            print("Please choose an option from 1 to 14.")
 
 
 if __name__ == "__main__":

@@ -1,3 +1,10 @@
+import csv
+from pathlib import Path
+
+
+ANIMALS_CSV = Path(__file__).resolve().parent / "data" / "animals.csv"
+
+
 class Animal:
     def __init__(self, species, price, country_of_origin, age, gender):
         self.species = species
@@ -14,16 +21,22 @@ class Animal:
         print(f"Gender: {self.gender}")
 
 
-animals = {
-    "Rabbit": Animal("Rabbit", 35.00, "Europe", "6 months", "Male or Female"),
-    "Hamster": Animal("Hamster", 15.00, "Syria", "4 months", "Male or Female"),
-    "Guinea Pig": Animal("Guinea Pig", 30.00, "South America", "5 months", "Male or Female"),
-    "Mouse": Animal("Mouse", 10.00, "Central Asia", "3 months", "Male or Female"),
-    "Gerbil": Animal("Gerbil", 18.00, "Mongolia", "4 months", "Male or Female"),
-    "Rat": Animal("Rat", 20.00, "Asia", "5 months", "Male or Female"),
-    "Turtle": Animal("Turtle", 45.00, "Varies by species", "1 year", "Male or Female"),
-    "Goldfish": Animal("Goldfish", 5.00, "China", "6 months", "Male or Female"),
-}
+def load_animals():
+    """Load animal records from the CSV file into Animal objects."""
+    with ANIMALS_CSV.open("r", newline="", encoding="utf-8") as file:
+        return {
+            row["name"]: Animal(
+                row["name"],
+                float(row["price"]),
+                row["origin"],
+                row["age"],
+                row["gender"],
+            )
+            for row in csv.DictReader(file)
+        }
+
+
+animals = load_animals()
 
 
 def display_animals():
@@ -59,7 +72,26 @@ def add_animal():
         return
     origin = input("Enter animal origin: ").strip() or "Unknown"
 
-    animals[name] = Animal(name, price, origin, age, gender)
+    new_animal = Animal(name, price, origin, age, gender)
+    try:
+        with ANIMALS_CSV.open("a", newline="", encoding="utf-8") as file:
+            writer = csv.DictWriter(
+                file, fieldnames=["name", "price", "age", "gender", "origin"]
+            )
+            writer.writerow(
+                {
+                    "name": name,
+                    "price": f"{price:.2f}",
+                    "age": age,
+                    "gender": gender,
+                    "origin": origin,
+                }
+            )
+    except OSError as error:
+        print(f"Could not save {name} to the animal CSV: {error}")
+        return
+
+    animals[name] = new_animal
     print(f"{name} added at €{price:.2f}.")
 
 
