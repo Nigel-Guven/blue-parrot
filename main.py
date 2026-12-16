@@ -11,6 +11,7 @@ from app.handlers.grooming_supplies_handler import GroomingSuppliesHandler
 from app.menu import get_menu_choice
 from app.utilities.csv_reader import read_csv
 from objects.bird import Bird
+from employee import employee_access
 
 animal_handler = AnimalHandler()
 bird_handler = BirdHandler()
@@ -35,8 +36,7 @@ def main():
         choice = get_menu_choice()
 
         if choice == "0":
-            print("\nSecret Employee Section HERE...")
-            break
+            employee_access()
 
         elif choice == "1":
             bird_handler.display_birds()
