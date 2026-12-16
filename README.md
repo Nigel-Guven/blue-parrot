@@ -20,12 +20,12 @@ The application will provide a terminal-based user interface where customers can
 ## 🎯 Project Requirements
 
 ### Customer Features
-- [ ] Display a menu of available products and categories.
-- [ ] Browse and select products.
-- [ ] Add multiple products to an order.
-- [ ] View additional details about individual products.
-- [ ] Review their current order.
-- [ ] View an order summary before completing their purchase.
+- [x] Display a menu of available products and categories.
+- [x] Browse and select products.
+- [x] Add multiple products to an order.
+- [x] View additional details about individual products.
+- [x] Review their current order.
+- [x] View an order summary before completing their purchase.
 
 ### Employee Features
 - [ ] Access employee functionality.
@@ -51,15 +51,15 @@ The pet shop will offer the following product categories:
 | 🩹 First Aid | First aid and animal care products. |
 | 🐾 Animals | Other animals available in the shop. |
 
-## 🐾 Animal Menu
+## 🐾 Animals
 
-A dedicated animal menu will allow customers to browse the animals available in the pet shop and view their details.
+Animals are one of the product categories. Their details are loaded from `data/animals.csv` and shown when a customer browses an animal.
 
 ## 🛠️ Technologies
 
 - **Language:** Python
 - **Interface:** Python Terminal
-- **Data Storage:** CSV files
+- **Data Storage:** CSV files in `data/`, including `orders.csv` for completed purchases.
 
 ## 🚀 Getting Started
 
