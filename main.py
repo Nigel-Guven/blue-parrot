@@ -1,4 +1,4 @@
-from animals import add_animal, display_animal_price, display_animals
+from animals import add_animal, display_animal_age, display_animal_price, display_animals
 from app.banner import display_banner
 from app.csv_reader import read_csv
 from objects.bird import Bird
@@ -17,8 +17,9 @@ def main():
         print("1. List birds")
         print("2. List animals and prices")
         print("3. Add an animal")
-        print("4. Show an animal's price")
-        print("5. Exit")
+        print("4. Show an animal's age")
+        print("5. Show an animal's price")
+        print("6. Exit")
 
         choice = input("Choose an option: ").strip()
         if choice == "1":
@@ -29,12 +30,14 @@ def main():
         elif choice == "3":
             add_animal()
         elif choice == "4":
-            display_animal_price()
+            display_animal_age()
         elif choice == "5":
+            display_animal_price()
+        elif choice == "6":
             print("Goodbye!")
             break
         else:
-            print("Please choose an option from 1 to 5.")
+            print("Please choose an option from 1 to 6.")
 
 if __name__ == "__main__":
     main()
