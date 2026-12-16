@@ -1,4 +1,4 @@
-'''class FirstAid():
+class FirstAid():
     def __init__(self, name, price, description):
         self.name = name
         self.price = price
@@ -54,3 +54,4 @@ def remove_firstaid_item():
         print(f"{item_name} has been removed")
     else:
         print(f"{item_name} not found")
+        '''

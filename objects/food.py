@@ -1,15 +1,15 @@
-# class Food():
-#     def __init__(self, food_name, price, description):
-#         self.name = food_name
-#         self.price = price
-#         self.description = description
+class Food():
+    def __init__(self, food_name, price, description):
+        self.name = food_name
+        self.price = price
+        self.description = description
     
-#     def display_info(self):
-#         print(f"Name: {self.name}")
-#         print(f"Price: €{self.price:.2f}")
-#         print(f"Description: {self.description}")
+    def display_info(self):
+        print(f"Name: {self.name}")
+        print(f"Price: €{self.price:.2f}")
+        print(f"Description: {self.description}")
 
-foods = {
+'''foods = {
     "Bird Seeds": (5.00, "A staple food source made from a mixture of seeds."),
     "Millet": (4.50, "Small, easily digestible grain seeds often sold on a stalk."),
     "Sunflower Seeds": (4.00, "High-fat, protein-rich seeds that give birds a strong energy boost."),
@@ -57,4 +57,4 @@ def remove_food():
         del foods[food_name]
         print(f"{food_name} has been removed")
     else:
-        print(f"{food_name} not found")
+        print(f"{food_name} not found")'''
