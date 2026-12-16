@@ -8,12 +8,15 @@ def display_banner():
 
 def display_menu():
     print("\n========== PET SHOP MENU ==========")
-    print("1. List birds")
-    print("2. List animals and prices")
-    print("3. Add an animal")
-    print("4. Show an animal's price")
-    print("5. Review order")
-    print("6. Exit")
+    print("1. List Birds")
+    print("2. List Animals")
+    print("3. List Bird Cages")
+    print("4. List First Aid Supplies")
+    print("5. List Food Supplies")
+    print("6. List Grooming Supplies")
+    print("7. List Breeding Supplies")
+    print("8. Review Order")
+    print("9. Exit")
     print("===================================")
 
 

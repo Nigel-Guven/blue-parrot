@@ -18,14 +18,20 @@ A Python-based terminal application that simulates a pet shop shopping experienc
 The application will provide a terminal-based user interface where customers can browse the pet shop's available products and services, select items and manage their orders.
 
 ## 🎯 Project Requirements
+## Tasks
+
+- Finish the objects    - Chelsie
+- Menu Display          - Nigel
+- Order                 - Kamali
+- Employee Access Part  - Maryam
 
 ### Customer Features
-- [ ] Display a menu of available products and categories.
-- [ ] Browse and select products.
-- [ ] Add multiple products to an order.
-- [ ] View additional details about individual products.
-- [ ] Review their current order.
-- [ ] View an order summary before completing their purchase.
+- [ ✅ ] Display a menu of available products and categories.
+- [ ✅ ] Browse and select products.
+- [ ✅ ] View additional details about individual products.
+- [ ✅ ] Add multiple products to an order.
+- [ ✅ ] Review their current order.
+- [ ✅ ] View an order summary before completing their purchase.
 
 ### Employee Features
 - [ ] Access employee functionality.
