@@ -6,10 +6,6 @@ from objects.bird import Bird
 animals = read_csv("data/animals.csv")
 birds = read_csv("data/birds.csv")
 cages = read_csv("data/cages.csv")
-
-animals = read_csv("data/animals.csv")
-birds = read_csv("data/birds.csv")
-cages = read_csv("data/cages.csv")
 firstaid = read_csv("data/firstaid.csv")
 foods = read_csv("data/foods.csv")
 breeding_supplies = read_csv("data/breeding_supplies.csv")
