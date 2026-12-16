@@ -1,24 +1,40 @@
+class Animal:
+    def __init__(self, species, price, country_of_origin, age, gender):
+        self.species = species
+        self.price = price
+        self.country_of_origin = country_of_origin
+        self.age = age
+        self.gender = gender
+
+    def display_info(self):
+        print(f"Species: {self.species}")
+        print(f"Price: €{self.price:.2f}")
+        print(f"Origin: {self.country_of_origin}")
+        print(f"Age: {self.age}")
+        print(f"Gender: {self.gender}")
+
+
 animals = {
-    "Rabbit": 35.00,
-    "Hamster": 15.00,
-    "Guinea Pig": 30.00,
-    "Mouse": 10.00,
-    "Gerbil": 18.00,
-    "Rat": 20.00,
-    "Turtle": 45.00,
-    "Goldfish": 5.00,
+    "Rabbit": Animal("Rabbit", 35.00, "Europe", "6 months", "Male or Female"),
+    "Hamster": Animal("Hamster", 15.00, "Syria", "4 months", "Male or Female"),
+    "Guinea Pig": Animal("Guinea Pig", 30.00, "South America", "5 months", "Male or Female"),
+    "Mouse": Animal("Mouse", 10.00, "Central Asia", "3 months", "Male or Female"),
+    "Gerbil": Animal("Gerbil", 18.00, "Mongolia", "4 months", "Male or Female"),
+    "Rat": Animal("Rat", 20.00, "Asia", "5 months", "Male or Female"),
+    "Turtle": Animal("Turtle", 45.00, "Varies by species", "1 year", "Male or Female"),
+    "Goldfish": Animal("Goldfish", 5.00, "China", "6 months", "Male or Female"),
 }
 
 
 def display_animals():
-    """Print every animal and its price."""
+    """Print each animal's name and price."""
     print("\nAvailable Animals:")
-    for name, price in animals.items():
-        print(f"{name}: €{price:.2f}")
+    for animal in animals.values():
+        print(f"{animal.species}: €{animal.price:.2f}")
 
 
 def add_animal():
-    """Prompt for an animal and price, then add it to the catalog."""
+    """Prompt for an animal's details, then add it to the catalog."""
     name = input("Enter animal name: ").strip()
     if not name:
         print("Animal name cannot be empty.")
@@ -36,15 +52,37 @@ def add_animal():
         print("Please enter a valid non-negative price.")
         return
 
-    animals[name] = price
+    age = input("Enter animal age: ").strip() or "Unknown"
+    gender = input("Enter animal gender (Male/Female): ").strip().capitalize()
+    if gender not in {"Male", "Female"}:
+        print("Please enter Male or Female.")
+        return
+    origin = input("Enter animal origin: ").strip() or "Unknown"
+
+    animals[name] = Animal(name, price, origin, age, gender)
     print(f"{name} added at €{price:.2f}.")
 
 
 def display_animal_price():
     """Prompt for an animal and print its price, if it is in the catalog."""
     name = input("Enter animal name: ").strip()
-    for animal, price in animals.items():
-        if animal.lower() == name.lower():
-            print(f"{animal}: €{price:.2f}")
+    for animal in animals.values():
+        if animal.species.lower() == name.lower():
+            print(f"{animal.species}: €{animal.price:.2f}")
             return
     print(f"{name or 'That animal'} is not in the catalog.")
+
+
+def display_animal_age():
+    """Prompt for an animal and print only its age."""
+    name = input("Enter animal name: ").strip()
+    for animal in animals.values():
+        if animal.species.lower() == name.lower():
+            print(f"{animal.species} age: {animal.age}")
+            return
+    print(f"{name or 'That animal'} is not in the catalog.")
+
+
+if __name__ == "__main__":
+    display_animals()
+    display_animal_price()
